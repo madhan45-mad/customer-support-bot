@@ -1,0 +1,28 @@
+{
+  "company_info": {
+    "name": "iNextLabs",
+    "description": "iNextLabs is a forward-thinking technology company specializing in AI, cloud computing, and prompt engineering. We are dedicated to providing innovative solutions and fostering the next generation of tech talent through our comprehensive internship programs.",
+    "services": [
+      "AI-powered solutions",
+      "Cloud infrastructure management",
+      "Prompt engineering and optimization",
+      "Custom software development"
+    ],
+    "internship_programs": {
+      "duration": "3-6 months",
+      "areas": [
+        "Artificial Intelligence",
+        "Cloud Computing",
+        "Prompt Engineering",
+        "Software Development"
+      ],
+      "application_contact": "hr@inextlabs.com"
+    },
+    "focus": "Our primary focus is on leveraging cutting-edge AI and cloud technologies to solve real-world problems and deliver exceptional value to our clients.",
+    "contact": {
+      "email": "contact@inextlabs.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Tech Avenue, Silicon Valley, CA 94043"
+    }
+  }
+}

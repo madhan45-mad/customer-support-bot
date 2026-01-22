@@ -1,0 +1,14 @@
+Prompt Engineering Experiment Results
+-------------------------------------
+
+This file summarizes the observations from testing different prompt styles with the iNextLabs Customer Support Bot.
+
+| Prompt Style   | Response Quality | Observation        |
+|----------------|------------------|--------------------|
+| Professional   | ⭐⭐⭐⭐           | Clear and formal   |
+| Friendly       | ⭐⭐⭐⭐⭐         | Best for students  |
+| Short          | ⭐⭐⭐             | Accurate but brief |
+| Detailed       | ⭐⭐⭐⭐⭐         | Highly informative |
+| Sales-Oriented | ⭐⭐⭐⭐           | Good persuasion    |
+
+-------------------------------------
